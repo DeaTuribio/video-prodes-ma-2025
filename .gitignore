@@ -1,0 +1,8 @@
+audio/
+saida/
+out/
+parts*/
+__pycache__/
+*.pyc
+*.wav
+*.mp3

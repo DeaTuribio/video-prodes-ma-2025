@@ -1,0 +1,12 @@
+# Python 3.10+  ·  instalar com: pip install -r requirements.txt
+pycairo          # desenho vetorial das cenas (precisa da biblioteca Cairo no sistema)
+numpy
+scipy
+pillow
+geopandas        # mapa do bioma e polígonos do Prodes
+shapely
+rasterio         # vetorização da cena "raster → polígono"
+soundfile        # música e narração
+# opcionais (narração):
+# kokoro-onnx    # voz sintética local (narr.py / mix.py)
+# sherpa-onnx    # reconhecimento de fala para sincronizar a narração (alinhar_narracao.py)
